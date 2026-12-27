@@ -1,3 +1,5 @@
 ### Hello! It's nice to meet you.
 
-I'm Michelle, an engineer and croissant enthusiast 🥐. Check out some of the cool stuff I've worked on! 
+I'm Michelle, an engineer and croissant enthusiast 🥐. 
+
+I like making games. Check out some of them below!
